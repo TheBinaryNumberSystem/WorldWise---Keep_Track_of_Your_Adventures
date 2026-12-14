@@ -22,3 +22,9 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Netlify, Neon, and env files
+.netlify
+.neon
+.env
+.env*.local
